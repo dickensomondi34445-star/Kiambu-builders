@@ -1,0 +1,239 @@
+<!Doctype html>
+<html>
+
+<head>
+    <title>Kiambu builders & suppliers ltd |construction & building materials</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f4f4f4;
+            color: #222;
+        }
+
+        header {
+            background: #0a2a4d;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        nav {
+            background: #0a95f1;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        .hero {
+            background: #0a2a4d;
+            color: white;
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        .hero a {
+            background: #0cf5d6;
+            color: rgb(235, 18, 18);
+            padding: 12px 25px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .section {
+            background: white;
+            margin: 20px;
+            padding: 25px;
+            border-radius: 8px;
+        }
+
+        .service {
+            display: flex;
+            gap: 15px;
+        }
+
+        .box {
+            background: #f4f4f4;
+            padding: 15px;
+            flex: 1;
+            border-left: 5px solid #f4f4f4;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th,
+        td {
+            border: 1px solid #CCC;
+            padding: 10px;
+            text-align: left;
+        }
+
+        th {
+            background: #0a2a4d;
+            color: white;
+        }
+
+        input,
+        textarea,
+        select {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0;
+            border: 1px solid #CCC;
+        }
+
+        button {
+            background: #0a2a4d;
+            color: white;
+            padding: 12px 25px;
+            border: none: cursor: pointer;
+        }
+
+        footer {
+            background: #0a2a4d;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <img src="images/logo.png" alt="Kiambu Builders logo">
+        <h1>KIAMBU BUILDERS & SUPPLIES LTD</h1>
+        <p>Building Trust. Delivery Quality</p>
+    </header>
+
+    <nav>
+        <a href="#Home">Home</a>
+        <a href="#about">About us</a>
+        <a href="#services">services</a>
+        <a href="#prices">price list</a>
+        <a href="#contact">contact</a>
+    </nav>
+
+    <div class="hero" id="home">
+        <h2>Quality construction & Building Material in Kiambu</h2>
+        <p>We supply cement,steel,timber,sand,ballast and offer full construction service </p>
+        <button onclick="document.getElementById('contact').scrollIntoView()">Get a Quote</button>
+        <br>
+    </div>
+
+
+    <div class="section" id="about">
+        <h2>About us</h2>
+        <p>Kiambu Builders & Supplies Ltd is a registered Kenyan company established in 2018.We serve
+            homeowners,contractors and developer across Kiambu,Nairobi and Thika.</p>
+        <p><b>Our Mission:</b> To deliver quality material and construction services on time and at fair prices</p>
+        <p><b>Our Vision:</b> To be the most trusted building partner in central Kenya.</p>
+    </div>
+
+
+    <div class="section" id="services">
+        <h2>Our Services-Gallery</h2>
+        <div class="gallery">
+            <img src="images/house1.jpg">
+            <img src="images/house2.jpg">
+            <img src="image/house3.jpg">
+            <div class="services">
+                <div class="box">
+                    <h3>1.Building Materials</h3>
+                    <p>cement,steel,timber,Mabati,sand,ballast,blocks and paints.Free delivery within Kiambu town.</p>
+                </div>
+                <div class="box">
+                    <h3>2.construction</h3>
+                    <p>Residential houses, perimeter walls, renovations and extension.We work with qualified engineers.
+                    </p>
+                </div>
+                <div class="box">
+                    <h3>3.Hardware & Tools</h3>
+                    <P>All hardware item, plumbing and electrical fittings at wholesale prices.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="section" id="prices">
+            <h2>price list</h2>
+            <table>
+                <tr>
+                    <th>Product</th>
+                    <th>Unit</th>
+                    <th>Price (Ksh)</th>
+                </tr>
+                <tr>
+                    <td>Bamburi cement 50kgs</td>
+                    <td>Bag</td>
+                    <td>750</td>
+                </tr>
+                <tr>
+                    <td>steel D12</td>
+                    <td>piece</td>
+                    <td>1,100</td>
+                </tr>
+                <tr>
+                    <td>Building sand</td>
+                    <td>Tonnes</td>
+                    <td>2,500</td>
+                </tr>
+                <tr>
+                    <td>Ballast</td>
+                    <td>Tonnes</td>
+                    <td>2,800</td>
+                </tr>
+            </table>
+            <p><i>Prices may vary. call for today's price.</i></p>
+
+        </div>
+
+        <div class="section" id="contact">
+            <h2>contact us / Request a Quote</h2>
+            <p><b>Location:</b> Kiambu town,opp. Kiambu market</p>
+            <p><b>phone:</b> 0759851452 | <b>Email:</b> dickensomondi34445@Gmail.com</p>
+            <p><b>Working Hours:</b> Mon-Sat: 7:30am-6:30am | Sun: closed</p>
+
+            <form>
+                <label> Full Name:</label>
+                <input type="text" placeholder="Enter your full name" required>
+
+
+
+                <label>Phone number:</label>
+                <input type="tel" placeholder="e.g 0781900579" required>
+
+                <label>service needed:</label>
+                <select>
+                    <option>Building materials</option>
+                    <option>Constructions</option>
+                    <option>Hardware</option>
+                    <option>Delivery</option>
+                </select>
+
+                <label>Your message:</label>
+                <textarea rows="4" placeholder=" What do you need?"></textarea>
+
+                <button type="submit">SEND REQUEST</button>
+            </form>
+        </div>
+
+        <footer>
+            <p>&copy; 2026 Kiambu Builders & Supplies Ltd. All Reserved.</p>
+            <p>Designed for quality and trust.</p>
+        </footer>
+
+</html>
